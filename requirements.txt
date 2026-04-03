@@ -1,0 +1,7 @@
+# Web 
+requests>=2.33.1
+lxml>=6.0.2
+# Database
+duckdb>=1.5.1
+polars>=1.39.3
+pyarrow>=23.0.1

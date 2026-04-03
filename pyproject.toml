@@ -1,0 +1,20 @@
+[project]
+name = "insidertracker"
+version = "0.1.0"
+description = "Python wrapper for OpenInsider.com"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.33.1",
+    "lxml>=6.0.2",
+    "duckdb>=1.5.1",
+    "polars>=1.39.3",
+    "pyarrow>=23.0.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/William-Kruta/OpenInsider"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
